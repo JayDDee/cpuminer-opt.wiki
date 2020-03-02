@@ -45,11 +45,14 @@ MacOS, OSx, Android, Haiku and reactOS are not supported.
 
 It is possible to run cpuminer-opt in a virtual machine but some CPU features may be missing emulation.
 CygWin has been known to work but has significantly lower performance than running a Windows binary natively.
+VMs and emulators are nit recommended.
 
 ### Server
 
 A stratum server for shared mode pool mining. Some pools also offer solo mining.
+
 A full node wallet for the coin to be mined using getwork.
+
 GBT is YMMV.
 
 
