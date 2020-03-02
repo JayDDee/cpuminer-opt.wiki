@@ -538,7 +538,7 @@ Using external data the coin can be identifed from its block number.
 
 `                      TTF @ 2758.00 kh/s: block 2y2d, share 2m38s`
 
-`                      Net TTF @ 1040.82 Gh/s: 3m29s
+`                      Net TTF @ 1040.82 Gh/s: 3m29s`
 
 
 
