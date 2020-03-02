@@ -271,11 +271,12 @@ The Suggested location is $HOME/usr/lib/
 
 `$ mkdir $HOME/usr/lib`
 
-3. Download and build other packages for mingw that don't have a mingw64
-   version available in the repositories.
+### Buld libraries
 
-Download the following source code packages from their respective and
-respected download locations, copy them to $HOME/usr/lib/ and uncompress them.
+Download and build other packages for mingw that don't have a mingw64 version available in the repositories.
+
+Download the following source code packages from their respective and respected download locations,
+copy them to $HOME/usr/lib/ and uncompress them.
 
 openssl
 curl
@@ -296,23 +297,26 @@ n is the number of CPU threads you want to use.
 
 openssl:
 
-`
-./Configure mingw64 shared --cross-compile-prefix=x86_64-w64-mingw32
-make
-`
+
+`./Configure mingw64 shared --cross-compile-prefix=x86_64-w64-mingw32`
+
+`make'
+
 
 curl:
 
-`./configure --with-winssl --with-winidn --host=x86_64-w64-mingw32
-make
-`
+`./configure --with-winssl --with-winidn --host=x86_64-w64-mingw32`
+
+`make`
+
 
 gmp:
 
-`
-./configure --host=x86_64-w64-mingw32
-make
-`
+
+`./configure --host=x86_64-w64-mingw32`
+
+`make`
+
 
 ### Tweak the environment.
 
