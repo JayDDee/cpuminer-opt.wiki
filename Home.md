@@ -1,1 +1,2 @@
-Welcome to the cpuminer-opt wiki!
+[Getting Started](https://github.com/JayDDee/cpuminer-opt/wiki/Getting-started)
+
