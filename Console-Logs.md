@@ -246,7 +246,7 @@ if everything is normal.
 * line 4: Optional lost hashrate, the sum of the effective hashrate of stale and rejected shares. Only
 displayed if not zero. Add this to effective hash rate for performance comparison with reference hash rate.
  
-* Line 5: Numner of shares submitted.
+* Line 5: Number of shares submitted.
 
 * Lines 6+: Optional number of stale or rejected shares or solved blocks, only displayed if not zero.
 
