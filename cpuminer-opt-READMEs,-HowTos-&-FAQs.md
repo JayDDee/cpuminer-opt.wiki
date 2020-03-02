@@ -561,7 +561,7 @@ Line 4:
 
 * TTF, an abbeviation for Time To Find, an estimate of the average time required to find either a block or a share for a given hash rate.
 * Reference hash rate of the miner, this is the traditional hash rate displayed by most miners. It is
-calculated by counting the number of hashes over time. It should be statistically equal to the sum of the
+calculated by counting the nonces hashed over time. It should be statistically equal to the sum of the
 effective hash rate and lost hash rate. 
 * Block TTF estimate calculated from miner's reference hash rate and network difficulty.
 * Share TTF estimate calculated from miner's reference hash rate and target difficulty.
