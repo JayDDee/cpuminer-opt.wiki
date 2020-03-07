@@ -79,6 +79,9 @@ have significant improvements and not all combinations are avalable in binary fo
 
 Some other messages are displayed based on options such as stratum connection, API enabled, CPU affinity etc.
 
+The CPU affinity map dispolayes in graphical form which logical CPUs are selected for mining. This is
+only displayed when using --threads or --cpu-affinity. The CPUs are listed from left to right starting with
+CPU 0 up to the number of logical CPUs available. A '!' indicates the CPU is a '.' if not. Example using -threads 4 --cpu-affinity 0x55 on an 8 core CPU:  [!.!.!.!.]
 
 ## New stratum, block, job report
 
