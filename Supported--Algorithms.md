@@ -108,7 +108,9 @@ The default key if not specified is NULL.
 
 ### Algorithms using scrypt parameters
 
-* scryptn2: --algo scrypt --param-n 1048576
+* scryptn2
+
+`--algo scrypt --param-n 1048576`
 
 * cpupower: --algo yespower --param-key "CPUpower: The number of CPU working or available for proof-of-work mining"
 
