@@ -281,8 +281,8 @@ displayed if not zero. Add this to effective hash rate for performance compariso
 
 * Lines 6+: Optional number of stale or rejected shares or solved blocks, only displayed if not zero.
 
-* Last Line: highest and lowest accepted share during the session. The lowest share shoulkd aproach the
-target diff over time. If it does not it likely affects performance and shpuld be reported. The highest
+* Last Line: highest and lowest accepted share during the session. The lowest share should aproach the
+target diff over time. If it does not it likely affects performance and should be reported. The highest
 share is FYI and provides perspective on solo mining expectations.
 
 
