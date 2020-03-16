@@ -115,9 +115,21 @@ The default key if not specified is NULL.
 
 ### Algorithms using scrypt parameters
 
+* scrypt
+
+`--algo scrypt`
+
+Scrypt with no paraneters uses the default N=1024 as used by Litecoin.
+
 * scryptn2
 
 `--algo scrypt --param-n 1048576`
+
+* yespower
+
+`--algo yespower`
+
+yespower with no parameters uses the default N=2048, R=32, Key=NULL.
 
 * cpupower
  
@@ -154,4 +166,10 @@ specification truncated.
 * yespowerltncg
 
 `--algo yespower --param-n 2048 --param-r 32 --param-key "LTNCGYES"`
+
+* yescrypt
+
+`--algo yescrypt`
+
+Yescrypt with no parameters uses the default N=2048, R=8, Key=NULL.
 
