@@ -289,7 +289,8 @@ displayed if not zero. Add this to effective hash rate for performance compariso
 
 * Last Line: highest and lowest accepted share during the session. The lowest share should aproach the
 target diff over time. If it does not it likely affects performance and should be reported. The highest
-share is FYI and provides perspective on solo mining expectations.
+share is FYI and provides perspective on solo mining expectations. The lowest share is reset when stratum
+difficulty is increased to avoid reporting a share with diff lower than the current target.
 
 
 ## CPU temperature and frequency report
