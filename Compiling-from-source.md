@@ -119,7 +119,7 @@ The Suggested location is $HOME/usr/lib/
 
 `$ mkdir $HOME/usr/lib`
 
-### Buld libraries
+### Build libraries
 
 Download and build other packages for mingw that don't have a mingw64 version available in the repositories.
 
