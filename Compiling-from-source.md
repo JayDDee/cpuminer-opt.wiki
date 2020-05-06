@@ -150,6 +150,7 @@ openssl:
 
 `make`
 
+Make may fail with an ld error, just ensure libcrypto-x_y-x64.dll & libssl-x_y-x64.dll were created.
 
 curl:
 
