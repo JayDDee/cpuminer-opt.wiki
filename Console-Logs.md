@@ -29,6 +29,7 @@ Somes logs and fields are colour coded based on their purpose or to highlight im
 * Red is a more serious error and is used when a share is rejected or when performance is affected or
   may cause the miner to stop mining and exit.
 
+Coloured output can be disabled with the --no-color option. Note U.S. spelling.
 
 ## Start up
 
