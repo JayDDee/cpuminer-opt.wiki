@@ -212,7 +212,7 @@ https://github.com/JayDDee/cpuminer-opt/releases
 Decompress and change to the cpuminer-opt directory.
 
 
-### Prepare to compile
+### Compile
 
 Create a link to the locally compiled version of gmp.h
 
