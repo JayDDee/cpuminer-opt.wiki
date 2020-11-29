@@ -220,6 +220,8 @@ Create a link to the locally compiled version of gmp.h
 
 ### Compile
 
+`./autogen.sh`
+
 Compile for the CPU architecture of the host machine:
 
 `CFLAGS="-O3 -march=native -Wall" ./configure $CONFIGURE_ARGS`
