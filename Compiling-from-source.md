@@ -69,7 +69,9 @@ or
 
 `$ ./autogen.sh`
 
+
 `$ CFLAGS="-O3 -march=native -Wall" ./configure --with-curl`
+
 
 `$ make -j [N]`
 
