@@ -146,7 +146,7 @@ Additionally, install mingw-w64.
 
 #### Create a local library
 
-Create a directory for libraries that that need to be compiled in the next stept step.
+Create a directory for libraries that need to be compiled in the next stept step.
 The Suggested location is $HOME/usr/lib/
 
 `$ mkdir $HOME/usr/lib`
