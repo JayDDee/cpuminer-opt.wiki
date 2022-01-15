@@ -110,9 +110,9 @@ Install the following additional packages required for compiling cpuminer-opt
 Other desired packages can also be installed at this time. Some useful ones not installed by default include
 git, openssh, wget, vim, zip, unzip ...
 
-#### Add MSYS2 to the system Path variable
+#### Update system Path variable
 
-Set the system Path environment variable to allow cpuminer-opt to run from a Windows terminal,
+Add MSYS2 to the system Path environment variable to allow cpuminer-opt to run from a Windows terminal,
 otherwise it can only run from an MSYS2 terminal.
 
 https://stackoverflow.com/questions/6951938/libgmp-10-dll-is-missing
