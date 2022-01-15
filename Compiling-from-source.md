@@ -107,7 +107,7 @@ otherwise it can only run from an MSYS2 terminal.
 https://stackoverflow.com/questions/6951938/libgmp-10-dll-is-missing
 
 4. Download and decompress cpuminer-opt source code or clone the repository with git (install git)
-to the directory of your choice. The MSYS2 home directory, usually c:\msys2\home\\[USER]\, or a subdirectory
+to the directory of your choice. The MSYS2 home directory, usually C:\msys2\home\\[USER]\, or a subdirectory
 is a good choice. If intending to use cpuminer.exe from a Windows terminal (step 3 was performed) the user's Windows Documents
 folder is recommended. It can be accessed from an MSYS2 terminal using the path /c/users/[USER]/documents.
 
