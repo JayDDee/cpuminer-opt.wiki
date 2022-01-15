@@ -104,8 +104,8 @@ otherwise it can only run from an MSYS2 terminal.
 
 https://stackoverflow.com/questions/6951938/libgmp-10-dll-is-missing
 
-4. Download and decompress cpuminer-opt source code to your MSYS2 home directory,
-usually c:\msys2\home\[windows user]\ or a directory of your choice.
+4. Download and decompress or cpuminer-opt source code or clone the git repo. Need to install git to clone.
+Your MSYS2 home directory, usually c:\msys2\home\\[windows user]\, or a directory of your choice can be used.
 
 5. Open "MSYS2 MinGW-w64" from the Windows start menu, change directories to the downloaded
 cpuminer-opt and compile.
