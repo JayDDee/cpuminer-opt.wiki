@@ -31,7 +31,7 @@
                           lyra2rev2     lyra2v2
                           lyra2rev3     lyrav2v3
                           lyra2z
-                          lyra2z330     Lyra2 330 rows, Zoin (ZOI)
+                          lyra2z330     Lyra2 330 rows
                           m7m           Magi (XMG)
                           minotaur      Ringcoin (RNG)
                           myr-gr        Myriad-Groestl
@@ -39,7 +39,7 @@
                           nist5         Nist5
                           pentablake    Pentablake
                           phi1612       phi
-                          phi2          Luxcoin (LUX)
+                          phi2
                           pluck         Pluck:128 (Supcoin)
                           polytimos     Ninja
                           power2b       MicroBitcoin (MBC)
@@ -62,7 +62,7 @@
                           tribus        Denarius (DNR)
                           vanilla       blake256r8vnl (VCash)
                           veltor        (VLT)
-                          verthash      Vertcoin (VCT)
+                          verthash      Vertcoin (VTC)
                           whirlpool
                           whirlpoolx
                           x11           Dash
@@ -151,7 +151,7 @@ yespower with no parameters uses the defaults N=2048, R=32, Key=NULL.
 
 `--algo yespower --param-key "LITBpower: The number of LITB working or available for proof-of-work mini"`
 
-The key length in the LITB POW specification  was incorrectly set resulting the actual key being 2 characters
+The key length in the LITB POW specification was incorrectly set resulting the actual key being 2 characters
 shorter than intended. The key parameter must be set as above, with the last 2 characters "ng" from the
 specification truncated.
 
