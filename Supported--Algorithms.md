@@ -40,7 +40,6 @@
                           pentablake    Pentablake
                           phi1612       phi
                           phi2          Luxcoin (LUX)
-                          phi2-lux      identical to phi2
                           pluck         Pluck:128 (Supcoin)
                           polytimos     Ninja
                           power2b       MicroBitcoin (MBC)
@@ -48,6 +47,7 @@
                           qubit         Qubit
                           scrypt        scrypt(1024, 1, 1) (default)
                           scrypt:N      scrypt(N, 1, 1)
+                          scryptn2      scrypt(1048576, 1,1)
                           sha256d       Double SHA-256
                           sha256q       Quad SHA-256, Pyrite (PYE)
                           sha256t       Triple SHA-256, Onecoin (OC)
