@@ -125,6 +125,12 @@ to the directory of your choice. The MSYS2 home directory, usually C:\msys2\home
 is a good choice. If intending to use cpuminer.exe from a Windows terminal the user's Windows Documents
 folder is recommended. It can be accessed from an MSYS2 terminal using the path /c/users/[USER]/documents.
 
+Here are a couple of convenient ways to download from the msys2 terminal:
+
+`$ git clone https://github.com/JayDDee/cpuminer-opt.git`
+
+
+
 #### Compile
 
 5. Open "MSYS2 MinGW-w64" from the Windows start menu, change directories to the downloaded
