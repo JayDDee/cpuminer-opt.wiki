@@ -30,7 +30,7 @@
   -s, --scantime=N      upper bound on time spent scanning current work when
                           long polling is unavailable, in seconds (default: 5)
 
-      --randomize       Randomize scan range start to reduce duplicates
+      --randomize       Randomize scan range (deprecated)
 
       --reset-on-stale  Workaround reset stratum if too many stale shares
 
@@ -72,7 +72,7 @@
 
       --cpu-affinity    set process affinity to cpu core(s), mask 0x3 for cores 0 and 1
 
-      --cpu-priority    set process priority (default: 0 idle, 2 normal to 5 highest)
+      --cpu-priority    set process priority (default: 0 idle, 2 normal to 5 highest) (deprecated)
 
   -b, --api-bind        IP/Port for the miner API (default: 127.0.0.1:4048)
 
