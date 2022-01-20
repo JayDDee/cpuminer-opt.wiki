@@ -139,11 +139,11 @@ Git will download the most recent source code, usually it should always match th
 
 Wget will download specific release X.Y.Z.
 
-'$ wget https://github.com/JayDDee/cpuminer-opt/releases/tag/vX.Y.Z`
+`$ wget https://github.com/JayDDee/cpuminer-opt/releases/tag/vX.Y.Z`
 
-'$ tar xvf cpuminer-opt-X.Y.Z.tar.gz`
+`$ tar xvf cpuminer-opt-X.Y.Z.tar.gz`
 
-'$ cd cpuminer-opt-X.Y.Z`
+`$ cd cpuminer-opt-X.Y.Z`
 
 #### Compile
 
