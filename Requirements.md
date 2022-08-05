@@ -10,6 +10,8 @@ Older CPUs are supported by cpuminer-multi by TPruvot but at reduced performance
 
 ARM, Aarch64, Raspberry Pi, PowerPC, RISCV, etc, and all 32 bit CPUs are not supported.
 
+Mining on mobile devices that meet the requirements is not recommended due to the risk of overheating. Mining has unlimited demand, it will push any device to or beyond its limits.
+
 ### Memory
 
 Memory requirements are very dependant on the algorithm. Some algorithms require over 100 MB per thread.
