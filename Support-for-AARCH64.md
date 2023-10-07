@@ -39,7 +39,9 @@ Problems can be reported through github issues, bitcointalk or by email. Open di
 
 https://bitcointalk.org/index.php?topic=5226770.0
 
-Successful compilation is the first step. The recommended procedure is to folllow thw Linux build instructions for installing dependencies.
+Successful compilation is the first step. The recommended procedure is to folllow the standard build instructions for Linux or MingW/MSys2
+with minor variations described below.
+
 Download the latest source code from git: 
 
 
