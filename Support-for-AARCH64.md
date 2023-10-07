@@ -10,7 +10,7 @@ Requirements:
 
 ## Status
 
-* Current status: nothing publicly released yet.
+* Current status: first release available, start testing
 
 Optimizations available in first public release:
 
