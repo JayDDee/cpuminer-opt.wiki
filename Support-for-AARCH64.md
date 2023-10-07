@@ -40,7 +40,9 @@ https://bitcointalk.org/index.php?topic=5226770.0
 Successful compilation is the first step. The recommended procedure is to folllow thw Linux build instructions for installing dependencies.
 Download the latest source code from git:
 `$ git clone https://github.com/JayDDee/cpuminer-opt.git`
+
 or
+
 `$ wget https://github.com/JayDDee/cpuminer-opt/archive/refs/heads/master.zip`
 
 `$ ./autogen.sh`
