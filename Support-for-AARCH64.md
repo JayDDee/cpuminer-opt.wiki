@@ -35,6 +35,7 @@ Monitor CPU temperature and ensure adequate ventilation and cooling as should be
 Please report all results and include your CPU and OS, any custom build options, miner startup messages, any errors or relevant logs and a clear description. Adding `--debug` is also recommendded. If the miner crashes familiarity with GDB is an asset.
 
 Problems can be reported through github issues, bitcointalk or by email. Open discussion is preferred.
+
 https://bitcointalk.org/index.php?topic=5226770.0
 
 Successful compilation is the first step. The recommended procedure is to folllow thw Linux build instructions for installing dependencies.
