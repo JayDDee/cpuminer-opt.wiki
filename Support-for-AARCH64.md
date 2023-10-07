@@ -36,6 +36,7 @@ Please report all results and include your CPU and OS, any custom build options,
 
 Problems can be reported through github issues, bitcointalk or by email. Open discussion is preferred.
 
+
 https://bitcointalk.org/index.php?topic=5226770.0
 
 Successful compilation is the first step. The recommended procedure is to folllow thw Linux build instructions for installing dependencies.
