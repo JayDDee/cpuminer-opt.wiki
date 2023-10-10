@@ -6,7 +6,7 @@ Community testing is requested because I have no ARM CPU at this time. I'm looki
 
 Requirements:
 * An ARM CPU supporting AArch64
-* Linux OS or Windows with MingW & MSys.
+* Linux OS.
 
 ## Status
 
@@ -39,8 +39,7 @@ Problems can be reported through github issues, bitcointalk or by email. Open di
 
 https://bitcointalk.org/index.php?topic=5226770.0
 
-Successful compilation is the first step. The recommended procedure is to folllow the standard build instructions for Linux or MingW/MSys2
-with minor variations described below.
+Successful compilation is the first step. The recommended procedure is to folllow the standard build instructions for Linux with minor variations described below.
 
 Download the latest source code from git: 
 
