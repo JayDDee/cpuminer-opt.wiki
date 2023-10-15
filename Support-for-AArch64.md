@@ -15,9 +15,9 @@ Requirements:
 The miner compiles and runs on Raspberry Pi 4B but only produces rejects. It's a start but there's a lot of work to do. Stay tuned
 
 Development environment:
-  Raspberry Pi-4B 8 GB
-  Ubuntu (Mate) 22.04 Raspberry Pi image
-  GCC-11.4
+*  Raspberry Pi-4B 8 GB
+*  Ubuntu (Mate) 22.04 Raspberry Pi image
+*  GCC-11.4
 
 Follow normal Linux build procedure but add "-flax-vector-conversions" to CFLAGS.
 
