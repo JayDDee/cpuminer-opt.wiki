@@ -12,6 +12,8 @@ Requirements:
 
 ## Status
 
+The following has not been comited yet. The currently available NEON code is unstable.
+
 The miner compiles and runs on Raspberry Pi 4B, and compiles for all version of armv8 with our without AES and SHA2.
 
 Development environment:
