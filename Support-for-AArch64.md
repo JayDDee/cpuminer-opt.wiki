@@ -27,7 +27,6 @@ The miner compiles and runs on Raspberry Pi 4B, and compiles for all version of 
 What works:
 * All algorithms except Hodl are working, some optimized, see below.
 * Unoptimized: Sha256dt, Blake2s, Scryptn
-* Partially optimized: X17, MinotaurX.
 * stratum+ssl and stratum+tcp are working, GBT is untested.
 * CPU and SW feature detection and reporting is working, algo features in progress, CPU brand not yet implemented.
 * CPU temperature and clock frequency is working.
