@@ -1,6 +1,5 @@
 Development is begining to provide support for ARM 64 bit CPUs using the aarch64 architecture.
 
-**Don't download yet, watch for the release announcement**
 This is provided as source code only and may be built on native Linux or following the existing procedure subject to the modifications detailed below.
 
 Bitcoin talk discussion thread: https://bitcointalk.org/index.php?topic=5226770.0
@@ -11,6 +10,8 @@ Requirements:
 * Linux OS.
 
 ## Status
+
+**cpuminer-opt-23.5 is released with the following...**
 
 2 way parallel hash will be implemented on aplicable algorithms for NEON and will also benefit x86_64 CPUs without AVX2.
 
