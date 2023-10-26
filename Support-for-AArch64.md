@@ -22,8 +22,6 @@ Development environment:
 
 Follow normal Linux build procedure but add "-flax-vector-conversions" to CFLAGS.
 
-Uncommited changes:
-
 The miner compiles and runs on Raspberry Pi 4B, and compiles for all version of armv8 with our without AES or SHA2 or both.
 
 What works:
