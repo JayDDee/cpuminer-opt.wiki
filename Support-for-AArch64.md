@@ -11,9 +11,9 @@ Requirements:
 
 ## Status
 
-**cpuminer-opt-23.6 is released, all users should apgrade**
+**cpuminer-opt-23.6 is released, all users should upgrade**
 
-Changes from v23.5 are highlighted.
+Changes from v23.5 are **highlighted**.
 
 2 way parallel hash will be implemented on aplicable algorithms for NEON and will also benefit x86_64 CPUs without AVX2.
 
