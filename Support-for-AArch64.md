@@ -61,6 +61,7 @@ Known problems:
 
 Short term plan:
 
+New: get it to build and work on Mac using Clang.
 Continue fixing parallel hash functions for x17 before propagating them to the rest of the X family.
 Figure out what's going on with verthash.
 Extend suport to x21s, x22i, x25x.
