@@ -15,9 +15,9 @@ Requirements:
 
 Highlights: more 2 way parallel implementations, AES for shavite.
 
-Development environment:
-*  Raspberry Pi-4B 8 GB
-*  Ubuntu Mate 22.04 Raspberry Pi image
+Upgraded development environment:
+*  Orange Pi 5 Plus 16 GB, Rockchip 8 core CPU with AES & SHA2
+*  Ubuntu Mate 22.04
 *  GCC-11.4
 
 Compile with:
