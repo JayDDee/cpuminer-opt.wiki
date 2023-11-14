@@ -21,7 +21,7 @@ Upgraded development environment:
 *  Ubuntu Mate 22.04
 *  GCC-11.4
 
-MacOS does not work natively but works from a Linux VM. Virtualbox does not support ARM but UTM/Qemu works at full speed.
+MacOS ARM does not work natively but works from a Linux VM. Virtualbox does not support ARM but UTM/Qemu works at full speed.
 Tested on Mac Mini M2 Ubuntu Mate 22.04. MacOS x86_64 is untested and unknown.
 
 Compile with:
