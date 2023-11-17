@@ -32,7 +32,7 @@ MacOS Does not work natively but will work from a Linux VM.
 ### Virtualization and Emulation
 
 It is possible to run cpuminer-opt in a virtual machine subject to the above requirements but some advanced CPU features may be not be supported by the emulator. CygWin has been known to work but has significantly lower performance than running a Windows binary natively.
-Virtialbox or VMWare are recommended for x86_64 hosts, UTM/Qemu is recommended for MacOS with AArch64.
+Virtualbox or VMWare are recommended for x86_64 hosts, UTM/Qemu is recommended for MacOS with AArch64.
 
 ### Server
 
