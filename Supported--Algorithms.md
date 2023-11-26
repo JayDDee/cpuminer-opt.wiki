@@ -20,7 +20,6 @@
                           groestl       Groestl coin
                           hex           x16r-hex
                           hmq1725       Espers
-                          hodl          Hodlcoin
                           jha           Jackpotcoin
                           keccak        Maxcoin
                           keccakc       Creative coin
