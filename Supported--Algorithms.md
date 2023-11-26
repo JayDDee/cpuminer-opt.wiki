@@ -32,8 +32,9 @@
                           lyra2rev3     lyrav2v3
                           lyra2z
                           lyra2z330     Lyra2 330 rows
-                          m7m           Magi (XMG)
-                          minotaur      Ringcoin (RNG)
+                          m7m           
+                          minotaur      
+                          minotaurx     
                           myr-gr        Myriad-Groestl
                           neoscrypt     NeoScrypt(128, 2, 1)
                           nist5         Nist5
@@ -49,9 +50,11 @@
                           scrypt:N      scrypt(N, 1, 1)
                           scryptn2      scrypt(1048576, 1,1)
                           sha256d       Double SHA-256
+                          sha256dt
                           sha256q       Quad SHA-256, Pyrite (PYE)
                           sha256t       Triple SHA-256, Onecoin (OC)
                           sha3d         Double keccak256 (BSHA3)
+                          sha512256d
                           shavite3      Shavite3
                           skein         Skein+Sha (Skeincoin)
                           skein2        Double Skein (Woodcoin)
@@ -80,6 +83,7 @@
                           x16rt-veil    Veil (VEIL)
                           x16s          Pigeoncoin (PGN)
                           x17
+                          x20r
                           x21s
                           x22i
                           x25x
