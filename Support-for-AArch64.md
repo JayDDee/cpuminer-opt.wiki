@@ -14,7 +14,7 @@ Requirements:
 
 **cpuminer-opt-23.14 is released**
 
-Hihjlights of this release: Groestl AES is working and enabled for x16*, minotaurx, hmq1725, allium and others. 
+Highlights of this release: Groestl AES is working and enabled for x16*, minotaurx, hmq1725, allium and others. 
 Development environment:
 *  Orange Pi 5 Plus 16 GB, Rockchip 8 core CPU with AES & SHA2
 *  Ubuntu Mate 22.04
