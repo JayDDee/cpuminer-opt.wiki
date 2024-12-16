@@ -23,7 +23,9 @@ Memory requirements are very dependant on the algorithm. Some algorithms require
 
 * 64 bit Linux OS. Debian and Fedora based distributions, including Ubuntu, Mint, RHEL and clones, are known to work and have all dependencies in their repositories. Others will work but may require more effort.
 
-* 64 bit Windows OS is supported on x86_64 only with mingw_w64 and msys2 or pre-built binaries. Windows 7 and newer work, XP is YMMV.
+* 64 bit Windows OS is supported on x86_64 with mingw_w64 and msys2 or pre-built binaries. Windows 7 and newer work, XP is YMMV.
+
+* Windows 11 is supported on aarch64 starting with cpuminer-opt-24.7 using mingw_w64 & msys2. Prebuilt binaries are not available.
 
 FreeBSD and other BSDs may work, YMMV. Alt OSs like Haiku, ReactOS, etc are not supported.
 
