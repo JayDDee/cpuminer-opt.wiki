@@ -157,7 +157,7 @@ On ARM CPUS add:
 There is a segfault issue (#440) with Windows on ARM. If the miner crashes with a segfault recompile with the following additional CFLAG:
 "-DARM_WIN_HACK"
 
-Running build-msys2.sh (x86_64 only) script will compile with the above options and should be used in most cases:
+Running build-msys2.sh (x86_64 only) script will compile with the default options and should be used in most cases:
 
 `$ ./build-msys2.sh`
 
@@ -165,11 +165,11 @@ There is no build script for ARM CPUs, use these commands adjusting the options 
 
 `$ ./autogen.sh`
 
-x86_64 CPU (Intel & AMD):
+For x86_64 CPU (Intel & AMD):
 
 `$ CFLAGS="-O3 -march=native -Wall -D_WIN32_WINNT=0x0601" ./configure --with-curl`
 
-aarch64, add "-DARM_WIN_HACK" if necessary:
+For AArch64 CPU, add "-DARM_WIN_HACK" if necessary:
 
 `$ CFLAGS="-O3 -march=native -Wall -D_WIN32_WINNT=0x0601 -flax_vector_conversions" ./configure --with-curl`
 
