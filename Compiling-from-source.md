@@ -127,6 +127,8 @@ New Intel Xeon CPUs are likely compatible with Rocketlake & Icelake builds if no
  
 Many examples for various desktop CPU architectures can be found for x86_64 in file build-allarch.sh, and for ARM64 in arbuild-all.sh.
 
+Windows on ARM64 may crash with a segfault. Adding "-DARM_WIN_HACK" to CFLAGS and recompiling may workaround the crash.
+
 #### Start mining.
 
 `$ ./cpuminer -a algo -o url -u username -p password`
