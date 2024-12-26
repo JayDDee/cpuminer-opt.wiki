@@ -65,7 +65,7 @@ Setting up the build environment on MacOS does not require an ApplID or need any
 
 Download and install Homebrew from https://brew.sh/.
 
-From a terminal use Homew to install packages:
+From a terminal use Hombrew to install packages:
 
 `% brew install aarch64-elf-binutils autoconf automake ca-certificates gettext git gmp isl jansson libmpc libunistring lz4 m4 mpfr pcre2 zstd`
 
