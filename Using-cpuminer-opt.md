@@ -8,7 +8,7 @@ performance.
 Windows binary files are named for the specific CPU architecture they were compiled for.
 See README.txt for details.
 
-Linux users must compile from source, see Compiling Wiki page.
+Linux & MacOS users must compile from source, Windows users are encouraged to compile from source, see compiling Wiki page.
 
 cpuminer-opt uses standard unix command line syntax and CLI options similar to ccminer and other forks of cpuminer. See CLI options Wiki page for a detailed description of important options.
 
