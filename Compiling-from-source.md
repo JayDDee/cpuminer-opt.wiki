@@ -92,6 +92,7 @@ x86_64 requires using GCC.
 There are many tutorials available on how to set a specific compiler, some are temporary and others are more persistent. The following will work for the existing terminal session.
 
 `$ export CC=gcc`
+
 `$ export CXX=g++`
 
 cpuminer-opt can now be compiled on MacOS.
