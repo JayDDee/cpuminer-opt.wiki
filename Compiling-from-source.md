@@ -144,7 +144,9 @@ It is recomended to Build with default options, this will usually produce the be
 or execute the commands manually to make changes to options:
 
 `$ ./autogen.sh`
+
 `$ CFLAGS="-O3 -march=native -Wall" ./configure --with-curl`
+
 `$ make -j N`
 
 N is the number of threads for the compiler to use. Use `-j $(nproc)` to use all CPU cores.
