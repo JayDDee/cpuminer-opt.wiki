@@ -163,6 +163,8 @@ Windows on ARM64 may crash with a segfault. See Windows section above. YMMV
 
 On Windows the executable file has a .exe extension.
 
+See https://github.com/JayDDee/cpuminer-opt/wiki/CLI-and-config-options for more mining options.
+
 # Building the Windows x86_64 binary package.
 
 This procedure is only used to build the Windows binary release package for x86_64 and is done from a Linux environment.
