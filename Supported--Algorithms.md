@@ -2,11 +2,9 @@
 
                           allium        Garlicoin
                           anime         Animecoin
-                          argon2        Argon2 coin (AR2)
-                          argon2d250    argon2d-crds, Credits (CRDS)
-                          argon2d500    argon2d-dyn,  Dynamic (DYN)
-                          argon2d4096   argon2d-uis, Unitus, (UIS)
-                          axiom         Shabal-256 MemoHash
+                          argon2d250
+                          argon2d500
+                          argon2d4096
                           blake         Blake-256 (SFR)
                           blake2b       Blake2b 256
                           blake2s       Blake-2 S
@@ -24,7 +22,6 @@
                           keccak        Maxcoin
                           keccakc       Creative coin
                           lbry          LBC, LBRY Credits
-                          luffa         Luffa
                           lyra2h        Hppcoin
                           lyra2re       lyra2
                           lyra2rev2     lyra2v2
@@ -40,7 +37,6 @@
                           pentablake    Pentablake
                           phi1612       phi
                           phi2
-                          pluck         Pluck:128 (Supcoin)
                           polytimos     Ninja
                           power2b       MicroBitcoin (MBC)
                           quark         Quark
@@ -54,10 +50,8 @@
                           sha256t       Triple SHA-256, Onecoin (OC)
                           sha3d         Double keccak256 (BSHA3)
                           sha512256d
-                          shavite3      Shavite3
                           skein         Skein+Sha (Skeincoin)
                           skein2        Double Skein (Woodcoin)
-                          skunk         Signatum (SIGT)
                           sonoa         Sono
                           timetravel    Machinecoin (MAC)
                           timetravel10  Bitcore
