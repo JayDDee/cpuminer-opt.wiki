@@ -164,6 +164,10 @@ specification truncated.
 
 `--algo yespower --param-r 32 --param-key "LTNCGYES"`
 
+* yespowertide
+
+`--algo yespower --param-r 8`
+
 * yescrypt
 
 `--algo yescrypt`
