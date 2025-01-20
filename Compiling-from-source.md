@@ -29,7 +29,7 @@ cpuminer-opt can now be compiled on Linux, see Compiling cpuminer-opt below.
 
 # Windows build environment
 
-cpuminer-top is compiled on Windows using MSys2 and MinGW64. This installs a Linux-like environment where cpuminer-opt can be compiled and run on a Windows computer. MS Visual Studio is not supported.
+cpuminer-opt is compiled on Windows using MSys2 and MinGW64. This installs a Linux-like environment where cpuminer-opt can be compiled and run on a Windows computer. MS Visual Studio is not supported.
 CPUs based on the x86_64 architecture (Intel & AMD) require Windows-7 64 bit and newer. ARM64 CPUs require Windows-11 or newer.
 The MSys2 file system is slow affecting build time, however, this does affect hashrate of cpuminer-opt.
 
