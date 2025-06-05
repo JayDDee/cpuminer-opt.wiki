@@ -160,6 +160,10 @@ specification truncated.
 
 `--algo yespower --param-key "UraniumX"`
 
+* yespoweradvc
+
+`--algo yespower --param-key "Let the quest begin"`
+
 * yespowerltncg
 
 `--algo yespower --param-r 32 --param-key "LTNCGYES"`
